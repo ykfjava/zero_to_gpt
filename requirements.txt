@@ -11,4 +11,4 @@ torchinfo
 sympy
 einops
 graphviz
-tokenizers
+tokenizers<1
